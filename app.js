@@ -3,7 +3,6 @@
   const $$ = (s) => Array.from(document.querySelectorAll(s));
   const cfg = window.NEXUS_RELEASE_CONFIG || {};
 
-  // Live Release State (Auto-synced from your GitHub Gist!)
   const liveRelease = {
     version: cfg.fallbackVersion || "1.0.1",
     downloadUrl: cfg.fallbackDownloadUrl || "",
@@ -105,7 +104,6 @@
   applyReleaseToUI();
   syncFromLiveGist();
 
-  // 1. Cinematic Iris Shutter Preloader
   const iris = $("#iris-loader");
   const irisFill = $("#iris-bar-fill");
   let loadP = 0;
@@ -118,7 +116,6 @@
     }
   }, 95);
 
-  // 2. Spatial Constellation Canvas
   const canvas = $("#prism-canvas");
   if (canvas) {
     const ctx = canvas.getContext("2d");
@@ -178,7 +175,6 @@
     requestAnimationFrame(frame);
   }
 
-  // 3. Scroll-Driven 3D Cinema Window Perspective + Streaming Text Demo
   const cw = $("#cinema-window");
   function updateCinemaTilt() {
     if (!cw) return;
@@ -202,7 +198,6 @@
     }, 35);
   }
 
-  // 4. Interactive Studio Feature Tabs
   const STUDIO_DATA = {
     pc: {
       tag: "HANDS-FREE AUTOMATION",
@@ -268,7 +263,6 @@
     });
   });
 
-  // 5. 3D Tilt + Specular Sheen on Cards
   $$(".tilt-card").forEach((card) => {
     card.addEventListener("pointermove", (e) => {
       const r = card.getBoundingClientRect();
@@ -285,7 +279,6 @@
     });
   });
 
-  // 6. Scroll Reveal Observer, Mobile Menu & Live Clock
   const io = new IntersectionObserver(
     (entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }),
     { threshold: 0.12 }
