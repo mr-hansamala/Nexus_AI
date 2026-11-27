@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS AI — Official Desktop Intelligence</title>
+  <meta name="description" content="NEXUS AI by mrhansamala — Free autonomous desktop AI for Windows with 3,273,653+ live cloud models, 4K Media Studio, All-Languages Live Voice, and full PC control." />
+  <link rel="icon" href="assets/nexus_logo.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Live Interactive Spatial Constellation & Prism Light Canvas -->
+  <div class="cinema-backdrop" aria-hidden="true">
+    <canvas id="prism-canvas"></canvas>
+    <div class="beam beam-left"></div>
+    <div class="beam beam-right"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- Cinematic Iris Shutter Preloader -->
+  <div class="iris-loader" id="iris-loader">
+    <div class="iris-core">
+      <div class="iris-ring r1"></div>
+      <div class="iris-ring r2"></div>
+      <div class="iris-ring r3"></div>
+      <img src="assets/nexus_logo.png" alt="NEXUS AI" class="iris-logo" />
+    </div>
+    <div class="iris-label">NEXUS AI</div>
+    <div class="iris-bar"><div class="iris-bar-fill" id="iris-bar-fill"></div></div>
+  </div>
+
+  <!-- Minimalist Floating Cinema Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#hero" class="brand">
+        <img src="assets/nexus_logo.png" alt="NEXUS AI" />
+        <span>NEXUS AI</span>
+        <em class="ver-chip" id="nav-ver">v1.0.1</em>
+      </a>
+
+      <nav class="nav-center" aria-label="Main navigation">
+        <a href="#cinema">Experience</a>
+        <a href="#studio">Features</a>
+        <a href="#bento">Capabilities</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="btn-prism-sm magnetic js-download-exe" type="button">
+          <span>Download Free</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-sheet" id="mobile-sheet">
+    <div class="mobile-sheet-inner">
+      <a href="#cinema">Experience</a>
+      <a href="#studio">Features</a>
+      <a href="#bento">Capabilities</a>
+      <a href="#download">Download</a>
+      <button class="btn-prism full-w js-download-exe" type="button">Download NEXUS AI</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO: APPLE KEYNOTE x OBSIDIAN PRISM -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-kicker reveal">
+          <span class="pulse-dot"></span>
+          <span>Official Windows Release &middot; <strong id="hero-ver">v1.0.1</strong> &middot; Free Forever</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Intelligence that <span class="serif-italic">actually</span><br />
+          <span class="prism-text">runs your desktop.</span>
+        </h1>
+
+        <p class="hero-lead reveal">
+          Meet <strong>NEXUS AI</strong> — an autonomous Windows assistant with <strong>3,273,653+ live cloud models</strong>,
+          <strong>0 MB</strong> local model storage, unlimited free usage, 4K Media Studio, and natural voice in 20+ languages.
+          One shortcut: <code>Alt + Space</code>.
+        </p>
+
+        <div class="hero-actions reveal">
+          <button class="btn-prism magnetic js-download-exe" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download for Windows</span>
+            <em class="btn-sub-ver" id="hero-btn-ver">v1.0.1</em>
+          </button>
+          <a class="btn-ghost magnetic" href="#studio">
+            <span>See It In Action</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-metrics reveal">
+          <div class="metric-item">
+            <strong data-target="3273653" data-suffix="+">3,273,653+</strong>
+            <span>Live Cloud Models</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <strong>0 MB</strong>
+            <span>Model Storage Used</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <strong>Unlimited</strong>
+            <span>Free Tokens Forever</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <strong>20+</strong>
+            <span>Live Voice Languages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D PERSPECTIVE SCROLL-DRIVEN DESKTOP CINEMA STAGE -->
+    <section class="cinema-section" id="cinema">
+      <div class="container">
+        <div class="cinema-stage-wrap">
+          <div class="cinema-window" id="cinema-window">
+            <div class="cw-bar">
+              <div class="cw-brand">
+                <img src="assets/nexus_logo.png" alt="NEXUS AI" />
+                <div>
+                  <strong>NEXUS AI</strong>
+                  <span>NEXUS AI &middot; Official</span>
+                </div>
+              </div>
+              <div class="cw-controls">
+                <span>S</span><span>M</span><span>L</span>
+                <span class="cw-pill">Pearl Light</span>
+              </div>
+            </div>
+
+            <div class="cw-body">
+              <div class="cw-msg cw-user">
+                Play my favorite song on YouTube, analyze ETHUSDT on TradingView, and create a 4K sunset wallpaper.
+              </div>
+              <div class="cw-msg cw-ai">
+                <div class="cw-aurora">
+                  <i class="cw-dot"></i>
+                  <span>NEXUS AI &middot; Autonomous Multi-Tasking</span>
+                </div>
+                <div class="cw-stream-text" id="cw-stream-text"></div>
+                <div class="cw-action-chips">
+                  <span class="cw-chip done">YouTube Playing</span>
+                  <span class="cw-chip done">TradingView ETHUSDT Live</span>
+                  <span class="cw-chip accent">4K Wallpaper Ready</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cw-composer">
+              <span class="cw-mode active">Auto</span>
+              <span class="cw-mode">Image</span>
+              <span class="cw-mode">Video</span>
+              <span class="cw-mode">PC Control</span>
+              <div class="cw-fake-input">Message NEXUS AI in any language...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CINEMATIC FEATURE STUDIO (TABBED LIVE PREVIEWS) -->
+    <section class="studio-section" id="studio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">INTERACTIVE STUDIO</span>
+          <h2>One assistant. <span class="serif-italic">Every</span> workflow.</h2>
+          <p>Switch between modes below to preview how NEXUS AI transforms your everyday Windows experience.</p>
+        </div>
+
+        <div class="studio-tabs reveal" role="tablist">
+          <button class="s-tab active" type="button" data-tab="pc">Autonomous PC</button>
+          <button class="s-tab" type="button" data-tab="media">4K Media Studio</button>
+          <button class="s-tab" type="button" data-tab="voice">All-Languages Voice</button>
+          <button class="s-tab" type="button" data-tab="files">Files, Vision &amp; ZIP</button>
+        </div>
+
+        <div class="studio-card tilt-card reveal" id="studio-card">
+          <div class="studio-info">
+            <span class="studio-tag" id="st-tag">HANDS-FREE AUTOMATION</span>
+            <h3 id="st-title">Control apps, browser, YouTube &amp; live markets</h3>
+            <p id="st-desc">Ask NEXUS AI to open apps, search and auto-play YouTube videos, read web pages directly for you, or run live multi-timeframe TradingView chart analysis on any crypto pair.</p>
+            <ul class="studio-list" id="st-list">
+              <li>Direct YouTube search &amp; instant #1 video auto-play</li>
+              <li>50+ crypto &amp; market pairs with live multi-timeframe signals</li>
+              <li>Reads live websites directly and summarizes without leaving chat</li>
+            </ul>
+          </div>
+          <div class="studio-visual" id="studio-visual">
+            <div class="vis-orb-wrap">
+              <div class="vis-ring"></div>
+              <div class="vis-card-floating" id="st-visual-card">
+                <div class="vis-badge">LIVE EXECUTION</div>
+                <div class="vis-line" id="st-v1">Opening TradingView ETHUSDT...</div>
+                <div class="vis-line dim" id="st-v2">15m / 1h / 4h Trend Confluence Verified</div>
+                <div class="vis-meter"><div class="vis-meter-fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D TILT GLASS BENTO GRID -->
+    <section class="bento-section" id="bento">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">DESIGNED FOR CLARITY</span>
+          <h2>Calm on the surface. <span class="serif-italic">Limitless</span> underneath.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card wide tilt-card reveal">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Zero Local Bloat, Infinite Scale</h3>
+            <p>Access over 3,273,653+ live cloud models with instant automatic failover and zero gigabytes wasted on your hard drive. Runs effortlessly even on everyday CPU-only laptops.</p>
+          </article>
+
+          <article class="bento-card tilt-card reveal">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Speak &amp; Type Any Language</h3>
+            <p>Seamless Sinhala, English, Tamil, Hindi, Japanese, Arabic, Spanish, and 20+ world languages with smooth Win+Space switching.</p>
+          </article>
+
+          <article class="bento-card tilt-card reveal">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3>4K Images &amp; Stereo Video</h3>
+            <p>Choose Standard, HD, 2K, or 4K outputs, refine images with reply-to-edit, and enjoy built-in mini-games while rendering.</p>
+          </article>
+
+          <article class="bento-card wide tilt-card reveal">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Drag, Drop &amp; Download Instantly</h3>
+            <p>Attach images, videos, documents, or archives with your prompt — and download newly created files or full project ZIPs in a single click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GIST-SYNCED OFFICIAL DOWNLOAD SECTION (SINGLE CLEAN RELEASE CARD) -->
+    <section class="download-section" id="download">
+      <div class="container">
+        <div class="download-monolith tilt-card reveal">
+          <div class="monolith-glow" aria-hidden="true"></div>
+
+          <div class="monolith-left">
+            <div class="live-sync-pill">
+              <span class="pulse-dot"></span>
+              <span id="gist-sync-status">Live Release &middot; Auto-Synced</span>
+            </div>
+
+            <h2>Download <span class="prism-text">NEXUS AI</span></h2>
+            <p class="monolith-sub">
+              One standalone Windows app. Completely free forever with automatic updates built right in.
+            </p>
+
+            <div class="whats-new-box">
+              <div class="wn-head">
+                <span>WHAT'S NEW IN <strong id="dl-version-label">v1.0.1</strong></span>
+              </div>
+              <ul class="wn-list" id="dl-changelog">
+                <li>3D Glassmorphism UI + Smooth Cinematic Motion</li>
+                <li>Always-on 'Nexus' Wake-Word Auto-Open</li>
+                <li>Stereo Sound Unlimited Video &amp; Live Preview</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="monolith-right">
+            <div class="dl-logo-pedestal">
+              <img src="assets/nexus_logo.png" alt="NEXUS AI" />
+            </div>
+            <div class="dl-price-tag">FREE <span>&middot; Unlimited</span></div>
+            <button class="btn-prism full-w magnetic js-download-exe" id="main-download-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download NEXUS_AI.exe</span>
+            </button>
+            <div class="dl-reqs">Windows 10 / 11 (64-bit) &middot; No GPU Required &middot; 0 MB Model Storage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CLEAN CINEMA FOOTER -->
+  <footer class="cinema-footer">
+    <div class="container footer-inner">
+      <div class="f-left">
+        <img src="assets/nexus_logo.png" alt="NEXUS AI" />
+        <div>
+          <strong>NEXUS AI</strong>
+          <span>Created by mrhansamala &middot; Sri Lanka</span>
+        </div>
+      </div>
+      <div class="f-right">
+        <span id="footer-time">--:-- LKT</span>
+        <span>&copy; <span id="f-year">2026</span> NEXUS AI. Free Forever.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download Status Toast -->
+  <div class="dl-toast" id="dl-toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
